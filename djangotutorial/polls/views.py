@@ -1,6 +1,6 @@
-from django.shortcuts import HttpResponce
+from django.shortcuts import HttpResponse
 
 # Create your views here.
 
 def index(request):
-    return HttpResponce("Hello Nexus")
+    return HttpResponse("Hello Nexus")
